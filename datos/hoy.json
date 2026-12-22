@@ -1,1 +1,101 @@
-{}
+{
+ "fecha": "2026-12-21",
+ "ejemplo": true,
+ "indicadores": [
+  {
+   "nombre": "Inflación anual de EE. UU.",
+   "actual": 3.0,
+   "anterior": 3.2,
+   "unidad": "%",
+   "paso": 0.2,
+   "sube": "Los precios suben más rápido: la Fed podría mantener las tasas altas.",
+   "baja": "Los precios suben más lento: la Fed tiene más espacio para bajar tasas."
+  },
+  {
+   "nombre": "Desempleo en EE. UU.",
+   "actual": 4.2,
+   "anterior": 4.1,
+   "unidad": "%",
+   "paso": 0.1,
+   "sube": "Hay menos empleo: la economía se enfría un poco.",
+   "baja": "Hay más empleo: la economía se ve fuerte."
+  },
+  {
+   "nombre": "Tasa de la Fed",
+   "actual": 4.5,
+   "anterior": 4.75,
+   "unidad": "%",
+   "paso": 0.25,
+   "sube": "Endeudarse sale más caro: se frena el consumo.",
+   "baja": "Endeudarse sale más barato: se estimula el consumo."
+  }
+ ],
+ "calendario": [
+  {
+   "fecha": "Ejemplo",
+   "evento": "Aquí irá la agenda de la semana (Fase 2)."
+  }
+ ],
+ "titulares": [
+  {
+   "titulo": "Titular de ejemplo",
+   "medio": "Medio de ejemplo",
+   "url": "#",
+   "fecha": "2026-12-21"
+  }
+ ],
+ "quiz": [
+  {
+   "p": "¿Inflación anual de EE. UU. subió o bajó frente al dato anterior?",
+   "opciones": [
+    "Subió",
+    "Bajó",
+    "Se quedó igual"
+   ],
+   "correcta": 1,
+   "explica": "Los precios suben más lento: la Fed tiene más espacio para bajar tasas."
+  },
+  {
+   "p": "¿Desempleo en EE. UU. subió o bajó frente al dato anterior?",
+   "opciones": [
+    "Subió",
+    "Bajó",
+    "Se quedó igual"
+   ],
+   "correcta": 0,
+   "explica": "Hay menos empleo: la economía se enfría un poco."
+  },
+  {
+   "p": "¿Tasa de la Fed subió o bajó frente al dato anterior?",
+   "opciones": [
+    "Subió",
+    "Bajó",
+    "Se quedó igual"
+   ],
+   "correcta": 1,
+   "explica": "Endeudarse sale más barato: se estimula el consumo."
+  },
+  {
+   "p": "¿Cuál fue el dato más reciente de «Inflación anual de EE. UU.»?",
+   "opciones": [
+    "2.4%",
+    "3%",
+    "2.6%",
+    "2.8%"
+   ],
+   "correcta": 1,
+   "explica": "Los precios suben más lento: la Fed tiene más espacio para bajar tasas."
+  },
+  {
+   "p": "¿Cuál fue el dato más reciente de «Desempleo en EE. UU.»?",
+   "opciones": [
+    "4.1%",
+    "4.4%",
+    "4.2%",
+    "4.5%"
+   ],
+   "correcta": 2,
+   "explica": "Hay menos empleo: la economía se enfría un poco."
+  }
+ ]
+}

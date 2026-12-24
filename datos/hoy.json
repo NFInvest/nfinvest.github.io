@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-23",
+ "fecha": "2026-12-24",
  "ejemplo": true,
  "indicadores": [
   {
@@ -41,7 +41,7 @@
    "titulo": "Titular de ejemplo",
    "medio": "Medio de ejemplo",
    "url": "#",
-   "fecha": "2026-12-23"
+   "fecha": "2026-12-24"
   }
  ],
  "quiz": [
@@ -78,10 +78,10 @@
   {
    "p": "¿Cuál fue el dato más reciente de «Inflación anual de EE. UU.»?",
    "opciones": [
-    "2.6%",
     "3.2%",
+    "2.4%",
     "3%",
-    "2.4%"
+    "2.6%"
    ],
    "correcta": 2,
    "explica": "Los precios suben más lento: la Fed tiene más espacio para bajar tasas."
@@ -89,12 +89,12 @@
   {
    "p": "¿Cuál fue el dato más reciente de «Desempleo en EE. UU.»?",
    "opciones": [
+    "3.9%",
+    "4.4%",
     "4.1%",
-    "4.5%",
-    "4.2%",
-    "4.4%"
+    "4.2%"
    ],
-   "correcta": 2,
+   "correcta": 3,
    "explica": "Hay menos empleo: la economía se enfría un poco."
   }
  ]

@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-29",
+ "fecha": "2026-12-30",
  "ejemplo": true,
  "indicadores": [
   {
@@ -41,7 +41,7 @@
    "titulo": "Titular de ejemplo",
    "medio": "Medio de ejemplo",
    "url": "#",
-   "fecha": "2026-12-29"
+   "fecha": "2026-12-30"
   }
  ],
  "quiz": [
@@ -78,9 +78,9 @@
   {
    "p": "¿Cuál fue el dato más reciente de «Inflación anual de EE. UU.»?",
    "opciones": [
-    "2.6%",
-    "3%",
     "3.2%",
+    "3%",
+    "2.6%",
     "3.6%"
    ],
    "correcta": 1,
@@ -89,12 +89,12 @@
   {
    "p": "¿Cuál fue el dato más reciente de «Desempleo en EE. UU.»?",
    "opciones": [
-    "3.9%",
-    "4.2%",
+    "4%",
     "4.1%",
-    "4.4%"
+    "4.2%",
+    "3.9%"
    ],
-   "correcta": 1,
+   "correcta": 2,
    "explica": "Hay menos empleo: la economía se enfría un poco."
   }
  ]

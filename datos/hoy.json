@@ -1,5 +1,5 @@
 {
- "fecha": "2027-01-01",
+ "fecha": "2027-01-02",
  "ejemplo": true,
  "indicadores": [
   {
@@ -41,7 +41,7 @@
    "titulo": "Titular de ejemplo",
    "medio": "Medio de ejemplo",
    "url": "#",
-   "fecha": "2027-01-01"
+   "fecha": "2027-01-02"
   }
  ],
  "quiz": [
@@ -79,9 +79,9 @@
    "p": "¿Cuál fue el dato más reciente de «Inflación anual de EE. UU.»?",
    "opciones": [
     "3%",
-    "3.6%",
     "2.6%",
-    "3.2%"
+    "3.2%",
+    "3.6%"
    ],
    "correcta": 0,
    "explica": "Los precios suben más lento: la Fed tiene más espacio para bajar tasas."
@@ -89,12 +89,12 @@
   {
    "p": "¿Cuál fue el dato más reciente de «Desempleo en EE. UU.»?",
    "opciones": [
+    "3.9%",
     "4.3%",
-    "4.4%",
-    "4.2%",
-    "3.9%"
+    "4%",
+    "4.2%"
    ],
-   "correcta": 2,
+   "correcta": 3,
    "explica": "Hay menos empleo: la economía se enfría un poco."
   }
  ]
